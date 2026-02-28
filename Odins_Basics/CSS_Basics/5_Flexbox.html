@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+</head>
+<body>
+    <h1>Flexbox</h1>
+
+    <p>
+        Flexbox is a way to position items into columns or rows. These items will grow/shrink (Flex) based on rules that are defined within CSS styling.<br>
+        Flexbox is not just a single property but a whole toolbox of properties that can be used to put items where they are needed on the page more accurately.<br>
+        Some of these tools inside the toolbox will be used on the 'Flex Container' and others on 'Flex Items' which are 'Contained' inside the Flex Container.
+    </p>
+
+    <p>
+        A flex container is any element that has a display of flex (Display: flex;) A flex item is any element that lives directly inside of the flex container. This is shown below.
+    </p>
+
+    <img src="./Snippets/Flex_Examples.png" alt="Picture of flex items inside a flex container">
+
+    <p>
+        Any flex item element can also have a display of flex. This is basically a flex container holding flex items. Then one of those flex items can also be a flex container with its on flex items to arrange.
+    </p>
+
+    <img src="./Snippets/Flex_Container_inside_a_Item.png" alt="Flex inside a flex">
+
+    <h2>Flex Grow and Flex Shrink:</h2>
+
+    <p>
+        'Flex'... Flex is a shorthand declaration for 3 properties. Flex grow, Flex shrink and Flex basis. These properties can be set on flex items and they determine how the items size inside their containers.<br>
+        The below example of <strong>'flex: 1;'</strong> for the'div' flex item is actually shorthand for: <strong>'flex-grow: 1, flex-shrink: 1, flex-basis: 0'</strong>
+    </p>
+
+    <img src="./Snippets/Flex_Shorthand.png" alt="Flex shorthand example">
+
+    <br>
+
+    <h3>Flex Grow</h3>
+
+    <p>
+        Flex grow uses a single number as it value like '1' and this number is used as the the flex-growth factor. Basically when we apply 'flex: 1' to all the 'divs' in the example above<br>
+        we are asking for them all to grow evenly. This means each 'div' when finish as the same size as each other. If we set just one Div to a flex of 2 then this Div will grow twice the size as the others.<br>
+    </p>
+
+    <h3>Flex Shrink</h3>
+
+    <p>
+        Flex Shrink is just the opposite of flex grow. It sets the shrink factor when the items dont all fit into their container. An example is if a container has a width of 300px<br>
+        and each flex item inside this container has a width of 150px each then the items will not fit into its parent container because the total width will add up to 450px. If the flex-shrink is set to 1 then<br>
+        each flex item will shrink evenly untill they items all fit inside of their parent container. Same with flex grow... If one item is set to flex-shrink: 2 then this one item alone will shrink twice as fast as the others.<br>
+        If you do not want any iems to shrink then you would just set the flex-shrink to zero.
+    </p>
+
+    <h3>Flex Basis</h3>
+
+    <p>
+        Flex basis sets the initial size of the flex item so that any growing or shrinking will start from this baseline. The default value for the basis is '0' but having it set to zero will ignore the items width values<br>
+        and shrink all items evenly. Using the value 'auto' on flex basis will tell the item to check for a width declaration.
+    </p>
+
+    <p>
+        In general the most used was for flex options it 'flex: 1;' this is to help make elements like divs grow evenly
+    </p>
+
+    
+</body>
+</html>
+
+
